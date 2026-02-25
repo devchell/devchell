@@ -6,7 +6,7 @@
 ## 👋 Hello, I’m **Chell**!  
 > *Or João Vitor, if you prefer... but Chell sounds more epic, right?*  
 
-✨ **23 years old | Brazilian | Backend Developer and Digital World Creator** ✨  
+✨ **24 years old | Brazilian | Backend Developer and Digital World Creator** ✨  
 
 I’m passionate about technology, art, and games. </br>
 My goal is to create amazing experiences that combine logic and creativity to transport people into new dimensions. 🚀  
