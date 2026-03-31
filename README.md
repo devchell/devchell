@@ -1,96 +1,142 @@
-<h1 align="center">Chell • Software Developer</h1>
+<h1 align="center">Chell</h1>
 
 <p align="center">
-💻 Engenharia de Software • 🧠 Inteligência Artificial • 🚀 Soluções orientadas a negócio
+Software Engineer • AI • Systems & Business Solutions
 </p>
 
 <p align="center">
-Construindo sistemas eficientes, escaláveis e alinhados com problemas reais.
+<a href="#-pt-br">🇧🇷 Português</a> • 
+<a href="#-en">🇺🇸 English</a>
 </p>
 
 ---
 
-## 🧠 Sobre mim
+# 🇧🇷 PT-BR
 
-- 🔧 Atuação em **backend, manutenção de sistemas legados e resolução de problemas críticos**
-- 🧪 Experiência em **debug, QA, análise de falhas e melhoria contínua**
-- 💬 **Contato direto com clientes**, levantamento de requisitos e validação de soluções
-- 🧠 Evolução constante em **Inteligência Artificial e arquitetura de sistemas**
+## 🧠 Sobre
 
-Abordagem prática:
+Desenvolvedor com atuação em ambientes reais de produção, focado em resolver problemas de negócio com eficiência técnica.
 
-- 🏗️ Arquitetura e organização de código
-- 🔐 Segurança e boas práticas
-- ⚙️ Automação e eficiência operacional
-- 🎯 Foco em impacto real no negócio
+Experiência prática em:
 
----
-
-## ⚙️ Stack & Ferramentas
-
-<div align="center">
-
-![VB](https://img.shields.io/badge/VB.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-003B57?style=for-the-badge&logo=postgresql&logoColor=white)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-</div>
+- manutenção e evolução de sistemas legados  
+- debug e análise de falhas em produção  
+- contato direto com cliente  
+- automação de processos  
 
 ---
 
-## 📊 Estatísticas
+## ⚙️ Abordagem
 
-<div align="center">
+Não trabalho com stack fixa.
 
-<img src="https://github-readme-stats.vercel.app/api?username=devchell&show_icons=true&theme=tokyonight&hide_border=true" />
+Tecnologia é escolhida com base em:
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=devchell&layout=compact&theme=tokyonight&hide_border=true" />
+- contexto do problema  
+- custo de manutenção  
+- escalabilidade  
+- impacto no negócio  
 
-</div>
+Foco em:
+
+- arquitetura limpa  
+- previsibilidade  
+- simplicidade  
+- eficiência  
 
 ---
 
 ## 🚀 Projetos
 
-Meus repositórios são focados em:
+- automação de processos  
+- sistemas empresariais  
+- aplicações com IA  
+- ferramentas internas  
 
-- 🚀 Automação e suporte empresarial  
-- 🧠 Aplicações e estudos em Inteligência Artificial  
-- 🛠️ Ferramentas para produtividade e melhoria de fluxo  
-
-📌 Direcionamento:
-> Resolver problemas reais com soluções simples, eficientes e sustentáveis.
-
-🔗 Acesse:  
-https://devchell.com
+🔗 https://devchell.com  
 
 ---
 
-## 📈 Atividade
+## 🎯 Diferenciais
 
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=devchell&theme=tokyonight&hide_border=true" />
-
-</div>
+- visão de engenharia (não só código)  
+- entendimento de negócio  
+- experiência com legado (alta demanda)  
+- foco em eficiência  
+- comunicação com cliente  
 
 ---
 
 ## 🌐 Contato
 
-- 📧 Email: contato@devchell.com  
-- 💼 LinkedIn: https://www.linkedin.com/in/jvsnts/  
-- 🧠 Aberto a oportunidades e projetos desafiadores  
+- 📧 contato@devchell.com  
+- 💼 https://www.linkedin.com/in/jvsnts/  
 
 ---
 
-## 🧠 Filosofia
+# 🇺🇸 EN
 
-> "Código não é só sobre funcionar. É sobre resolver o problema certo, da melhor forma possível."
+## 🧠 About
+
+Software developer working in real production environments, focused on solving business problems with efficient technical solutions.
+
+Hands-on experience with:
+
+- legacy systems maintenance and evolution  
+- debugging and production issue analysis  
+- direct client communication  
+- process automation  
+
+---
+
+## ⚙️ Approach
+
+I don’t rely on a fixed tech stack.
+
+Technology is chosen based on:
+
+- problem context  
+- maintenance cost  
+- scalability  
+- business impact  
+
+Focus on:
+
+- clean architecture  
+- predictability  
+- simplicity  
+- efficiency  
+
+---
+
+## 🚀 Projects
+
+- process automation  
+- business systems  
+- AI-based solutions  
+- internal tools  
+
+🔗 https://devchell.com  
+
+---
+
+## 🎯 Highlights
+
+- engineering mindset (not just coding)  
+- business understanding  
+- legacy systems expertise  
+- efficiency-driven  
+- client communication  
+
+---
+
+## 🌐 Contact
+
+- 📧 contato@devchell.com  
+- 💼 https://www.linkedin.com/in/jvsnts/  
 
 ---
 
 <p align="center">
-⚡ Evolução contínua • foco em impacto real
+Focused on solving real problems through technology.
 </p>
