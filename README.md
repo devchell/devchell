@@ -1,23 +1,32 @@
-<h1 align="center">👋 Olá, eu sou o Chell</h1>
+<h1 align="center">Chell • Software Developer</h1>
 
 <p align="center">
-💻 Desenvolvedor de Sistemas <br>
-🚀 Focado em evolução constante e IA <br>
-🧠 Transformando problemas em soluções com código
+💻 Engenharia de Software • 🧠 Inteligência Artificial • 🚀 Soluções orientadas a negócio
+</p>
+
+<p align="center">
+Construindo sistemas eficientes, escaláveis e alinhados com problemas reais.
 </p>
 
 ---
 
-## 🚀 Sobre mim
+## 🧠 Sobre mim
 
-- 🔧 Desenvolvedor com foco em **backend, manutenção de sistemas legados e resolução de problemas reais**
-- 🧪 Experiência com **debug, QA, análise de erros e melhoria contínua**
-- 💬 Contato direto com clientes para entender e resolver demandas
-- 🧠 Estudando e evoluindo em **Inteligência Artificial e arquitetura de sistemas**
+- 🔧 Atuação em **backend, manutenção de sistemas legados e resolução de problemas críticos**
+- 🧪 Experiência em **debug, QA, análise de falhas e melhoria contínua**
+- 💬 **Contato direto com clientes**, levantamento de requisitos e validação de soluções
+- 🧠 Evolução constante em **Inteligência Artificial e arquitetura de sistemas**
+
+Abordagem prática:
+
+- 🏗️ Arquitetura e organização de código
+- 🔐 Segurança e boas práticas
+- ⚙️ Automação e eficiência operacional
+- 🎯 Foco em impacto real no negócio
 
 ---
 
-## 🧰 Tecnologias e Ferramentas
+## ⚙️ Stack & Ferramentas
 
 <div align="center">
 
@@ -34,24 +43,27 @@
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=devchell&show_icons=true&theme=tokyonight&hide_border=true)
+<img src="https://github-readme-stats.vercel.app/api?username=devchell&show_icons=true&theme=tokyonight&hide_border=true" />
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=devchell&layout=compact&theme=tokyonight&hide_border=true)
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=devchell&layout=compact&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
 
-## 🔥 Sobre os Projetos
+## 🚀 Projetos
 
-<!-- Você pode fixar repositórios no seu perfil do GitHub para aparecer aqui automaticamente -->
+Meus repositórios são focados em:
 
-- 🚀 Sistemas com foco em automação e suporte empresarial  
-- 🧠 Projetos voltados para aprendizado em IA  
-- 🛠️ Ferramentas para melhoria de fluxo e produtividade  
+- 🚀 Automação e suporte empresarial  
+- 🧠 Aplicações e estudos em Inteligência Artificial  
+- 🛠️ Ferramentas para produtividade e melhoria de fluxo  
 
-👉 Confira todos os projetos:  
-🔗 https://devchell.com
+📌 Direcionamento:
+> Resolver problemas reais com soluções simples, eficientes e sustentáveis.
+
+🔗 Acesse:  
+https://devchell.com
 
 ---
 
@@ -59,7 +71,7 @@
 
 <div align="center">
 
-![GitHub Streak](https://streak-stats.demolab.com?user=devchell&theme=tokyonight&hide_border=true)
+<img src="https://streak-stats.demolab.com?user=devchell&theme=tokyonight&hide_border=true" />
 
 </div>
 
@@ -67,9 +79,9 @@
 
 ## 🌐 Contato
 
-- 📧 Email: *contato@devchell.com*
-- 💼 LinkedIn: *https://www.linkedin.com/in/jvsnts/*
-- 🧠 Sempre aberto a novas oportunidades e desafios
+- 📧 Email: contato@devchell.com  
+- 💼 LinkedIn: https://www.linkedin.com/in/jvsnts/  
+- 🧠 Aberto a oportunidades e projetos desafiadores  
 
 ---
 
@@ -80,5 +92,5 @@
 ---
 
 <p align="center">
-⚡ Sempre evoluindo. Sempre construindo.
+⚡ Evolução contínua • foco em impacto real
 </p>
