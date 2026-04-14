@@ -53,7 +53,7 @@ Foco em:
 - aplicações com IA  
 - ferramentas internas  
 
-🔗 https://devchell.com  
+🔗 https://devchell.vercel.app/  
 
 ---
 
@@ -69,7 +69,7 @@ Foco em:
 
 ## 🌐 Contato
 
-- 📧 contato@devchell.com  
+- 📧 rodriguessnts@outlook.com  
 - 💼 https://www.linkedin.com/in/jvsnts/  
 
 ---
@@ -116,7 +116,7 @@ Focus on:
 - AI-based solutions  
 - internal tools  
 
-🔗 https://devchell.com  
+🔗 https://devchell.vercel.app/  
 
 ---
 
@@ -132,7 +132,7 @@ Focus on:
 
 ## 🌐 Contact
 
-- 📧 contato@devchell.com  
+- 📧 rodriguessnts@outlook.com  
 - 💼 https://www.linkedin.com/in/jvsnts/  
 
 ---
