@@ -1,142 +1,31 @@
-<h1 align="center">Chell</h1>
+# João Vitor Rodrigues
 
-<p align="center">
-Software Engineer • AI • Systems & Business Solutions
-</p>
+**Desenvolvedor Full Stack · Node.js, TypeScript, React, Next.js e PostgreSQL**
 
-<p align="center">
-<a href="#-pt-br">🇧🇷 Português</a> • 
-<a href="#-en">🇺🇸 English</a>
-</p>
+[Portfólio](https://devchell.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/jvsnts/) · [English](#english)
 
----
+Ajudo equipes a corrigir bugs e evoluir aplicações web que já estão em produção. Trabalho do diagnóstico à entrega: reproduzo a falha, delimito o que precisa mudar, implemento a correção e verifico o fluxo afetado.
 
-# 🇧🇷 PT-BR
+### Como posso ajudar
 
-## 🧠 Sobre
+- **Manutenção de aplicações web:** correção de bugs em interfaces React e Next.js, APIs Node.js e fluxos com PostgreSQL.
+- **Integrações e automação:** APIs REST, webhooks e rotinas para reduzir trabalho manual.
+- **Pequenas evoluções de produto:** formulários, painéis e funcionalidades com escopo e critérios de aceite definidos.
 
-Desenvolvedor com atuação em ambientes reais de produção, focado em resolver problemas de negócio com eficiência técnica.
+### Projetos selecionados
 
-Experiência prática em:
+- **[Nexo Astra](https://devchell.pages.dev/#projetos/nexo-astra.tsx)** — projeto pessoal em desenvolvimento. O case apresenta validação de entradas da API, persistência com PostgreSQL e testes de navegação com Playwright.
+- **[DinoBot Twitch](https://dinobot-twitch.vercel.app)** — bot e painel web para configurar comandos por canal, com Next.js, Fastify e PostgreSQL.
+- **[Portfólio devchell](https://devchell.pages.dev/)** — site em português e inglês com estudos de caso e uma interface navegável inspirada em editores de código.
 
-- manutenção e evolução de sistemas legados  
-- debug e análise de falhas em produção  
-- contato direto com cliente  
-- automação de processos  
+## English
 
----
+**Full Stack Developer · Node.js, TypeScript, React, Next.js & PostgreSQL**
 
-## ⚙️ Abordagem
+I help teams fix bugs and improve existing web applications. I reproduce the issue, agree on the scope, implement the change, and verify the affected workflow. I take on focused work such as bug fixes, REST API and webhook integrations, workflow automation, and small product improvements.
 
-Não trabalho com stack fixa.
+- **[Nexo Astra](https://devchell.pages.dev/en/#projetos/nexo-astra.tsx)** — personal project in development with API input validation, PostgreSQL persistence, and Playwright browser tests.
+- **[DinoBot Twitch](https://dinobot-twitch.vercel.app)** — Twitch bot and web dashboard for channel-specific commands.
+- **[devchell portfolio](https://devchell.pages.dev/en/)** — bilingual portfolio with project case studies and a code editor interface.
 
-Tecnologia é escolhida com base em:
-
-- contexto do problema  
-- custo de manutenção  
-- escalabilidade  
-- impacto no negócio  
-
-Foco em:
-
-- arquitetura limpa  
-- previsibilidade  
-- simplicidade  
-- eficiência  
-
----
-
-## 🚀 Projetos
-
-- automação de processos  
-- sistemas empresariais  
-- aplicações com IA  
-- ferramentas internas  
-
-🔗 https://devchell.vercel.app/  
-
----
-
-## 🎯 Diferenciais
-
-- visão de engenharia (não só código)  
-- entendimento de negócio  
-- experiência com legado (alta demanda)  
-- foco em eficiência  
-- comunicação com cliente  
-
----
-
-## 🌐 Contato
-
-- 📧 rodriguessnts@outlook.com  
-- 💼 https://www.linkedin.com/in/jvsnts/  
-
----
-
-# 🇺🇸 EN
-
-## 🧠 About
-
-Software developer working in real production environments, focused on solving business problems with efficient technical solutions.
-
-Hands-on experience with:
-
-- legacy systems maintenance and evolution  
-- debugging and production issue analysis  
-- direct client communication  
-- process automation  
-
----
-
-## ⚙️ Approach
-
-I don’t rely on a fixed tech stack.
-
-Technology is chosen based on:
-
-- problem context  
-- maintenance cost  
-- scalability  
-- business impact  
-
-Focus on:
-
-- clean architecture  
-- predictability  
-- simplicity  
-- efficiency  
-
----
-
-## 🚀 Projects
-
-- process automation  
-- business systems  
-- AI-based solutions  
-- internal tools  
-
-🔗 https://devchell.vercel.app/  
-
----
-
-## 🎯 Highlights
-
-- engineering mindset (not just coding)  
-- business understanding  
-- legacy systems expertise  
-- efficiency-driven  
-- client communication  
-
----
-
-## 🌐 Contact
-
-- 📧 rodriguessnts@outlook.com  
-- 💼 https://www.linkedin.com/in/jvsnts/  
-
----
-
-<p align="center">
-Focused on solving real problems through technology.
-</p>
+[LinkedIn](https://www.linkedin.com/in/jvsnts/) · [Portfolio](https://devchell.pages.dev/en/)
